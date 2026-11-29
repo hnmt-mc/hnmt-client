@@ -1,0 +1,37 @@
+﻿{
+  "schema": 1,
+  "updatedAt": "2026-11-29T00:00:00Z",
+  "articles": [
+    {
+      "id": "welcome-community-feed",
+      "title": "ニュース広場を開設しました",
+      "body": "日ノ本コミュニティのニュース広場です。報道機関の記事と、各国の声明をここで確認できます。\n\n運営が feed.json を更新すると、ランチャーに自動で反映されます。",
+      "agency": "日ノ本運営",
+      "category": "info",
+      "nation": "",
+      "publishedAt": "2026-11-29T00:00:00Z",
+      "pinned": true
+    },
+    {
+      "id": "press-guide",
+      "title": "報道機関のみなさまへ",
+      "body": "記事の掲載を希望する報道機関は、タイトル・本文・機関名・公開日を添えて運営までお送りください。\n掲載内容は運営が確認したうえで feed.json に追加します。",
+      "agency": "日ノ本運営",
+      "category": "press",
+      "nation": "",
+      "publishedAt": "2026-11-29T00:00:00Z",
+      "pinned": false
+    }
+  ],
+  "statements": [
+    {
+      "id": "sample-statement",
+      "nation": "日ノ本国",
+      "title": "声明欄のサンプル",
+      "body": "この欄には各国の声明が表示されます。国名をフォローすると、新しい声明が出たときにランチャーで通知します。",
+      "author": "日ノ本運営",
+      "importance": "normal",
+      "publishedAt": "2026-11-29T00:00:00Z"
+    }
+  ]
+}
