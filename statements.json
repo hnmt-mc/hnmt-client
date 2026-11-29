@@ -1,5 +1,15 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-29T00:00:00Z",
-  "statements": []
+  "updatedAt": "2026-11-29T12:08:15.468806Z",
+  "statements": [
+    {
+      "id": "discord-1576570486408741059",
+      "nation": "Hinomoto-Dev",
+      "title": "どうやらこれはテストみたいだ",
+      "body": "どうやらこれはテストみたいだ",
+      "author": "lna_ch",
+      "importance": "normal",
+      "publishedAt": "2026-11-29T12:08:15.223000Z"
+    }
+  ]
 }
