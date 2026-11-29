@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-29T12:08:15.468806Z",
+  "updatedAt": "2026-11-29T12:37:59.048929Z",
   "statements": [
+    {
+      "id": "discord-1576577967788654603",
+      "nation": "Hinomoto-Dev",
+      "title": "これもテストです",
+      "body": "これもテストです",
+      "author": "lna_ch",
+      "importance": "normal",
+      "publishedAt": "2026-11-29T12:37:58.923000Z"
+    },
     {
       "id": "discord-1576570486408741059",
       "nation": "Hinomoto-Dev",
