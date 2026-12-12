@@ -1,13 +1,31 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-12T00:00:00Z",
+  "updatedAt": "2026-12-12T00:39:00.334Z",
   "patches": [
+    {
+      "id": "2a46c9bf-70e7-4c9a-a6fb-ace869191d0e",
+      "version": "0.13.14-test",
+      "title": "パッチノート保存テスト",
+      "date": "2026-12-12",
+      "tags": [
+        "test"
+      ],
+      "body": "GitHub への保存テストです。\n確認後に削除します。",
+      "author": "lna_Ch",
+      "important": false,
+      "createdAt": "2026-12-12T00:39:00.115Z"
+    },
     {
       "id": "seed-0.13.13",
       "version": "0.13.13",
       "title": "ログイン必須化・リソースパック設定・F2 コピー提案",
       "date": "2026-12-12",
-      "tags": ["client", "login", "resourcepack", "screenshot"],
+      "tags": [
+        "client",
+        "login",
+        "resourcepack",
+        "screenshot"
+      ],
       "body": "・ランチャーを Microsoft ログイン必須に変更\n・サーバーリソースパックを「確認 / 自動OK / 自動拒否」から選択可能\n・F2 スクリーンショット保存後にチャットへ [コピー] を表示",
       "author": "日ノ本運営",
       "important": true,
@@ -18,7 +36,11 @@
       "version": "0.13.12",
       "title": "タイトル画面 / HUD Studio の UI 刷新",
       "date": "2026-12-09",
-      "tags": ["client", "ui", "hud"],
+      "tags": [
+        "client",
+        "ui",
+        "hud"
+      ],
       "body": "・墨色・生成り・朱色の共通デザインに統一\n・メインメニューを英日併記の1行ボタンに変更\n・HUD Studio のタブ、検索、一覧、フッターを再設計",
       "author": "日ノ本運営",
       "important": false,
@@ -29,7 +51,10 @@
       "version": "0.13.11",
       "title": "ホームに「戦況」を追加",
       "date": "2026-12-08",
-      "tags": ["client", "war"],
+      "tags": [
+        "client",
+        "war"
+      ],
       "body": "・参加中の国と町、現在のラウンド、勝ち数、ビーコン、滞在時間を表示\n・合戦中は残り時間、合戦外は次の合戦時刻を表示",
       "author": "日ノ本運営",
       "important": false,
@@ -40,7 +65,10 @@
       "version": "0.13.10",
       "title": "ゲーム内 Web Map HUD を削除",
       "date": "2026-11-29",
-      "tags": ["client", "hud"],
+      "tags": [
+        "client",
+        "hud"
+      ],
       "body": "・ゲーム内の Web Map HUD（ミニマップ）を削除\n・ランチャーの WEB MAP ボタンは維持",
       "author": "日ノ本運営",
       "important": false,
@@ -51,7 +79,11 @@
       "version": "0.13.09",
       "title": "国家声明を NATION カードに統合",
       "date": "2026-11-29",
-      "tags": ["client", "nation", "ui"],
+      "tags": [
+        "client",
+        "nation",
+        "ui"
+      ],
       "body": "・コミュニティ画面の NATION カードに国家声明を表示\n・ニュース広場を廃止し、声明閲覧に集約",
       "author": "日ノ本運営",
       "important": false,
