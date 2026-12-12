@@ -1,20 +1,7 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-12T00:39:00.334Z",
+  "updatedAt": "2026-12-12T00:39:15.036Z",
   "patches": [
-    {
-      "id": "2a46c9bf-70e7-4c9a-a6fb-ace869191d0e",
-      "version": "0.13.14-test",
-      "title": "パッチノート保存テスト",
-      "date": "2026-12-12",
-      "tags": [
-        "test"
-      ],
-      "body": "GitHub への保存テストです。\n確認後に削除します。",
-      "author": "lna_Ch",
-      "important": false,
-      "createdAt": "2026-12-12T00:39:00.115Z"
-    },
     {
       "id": "seed-0.13.13",
       "version": "0.13.13",
